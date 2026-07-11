@@ -1,0 +1,17 @@
+{
+    "geode": "3.7.4",
+    "gd": "2.2081",
+    "id": "farah.psychic21",
+    "version": "1.0.0",
+    "name": "2.1 Psychic",
+    "developer": "FARAH",
+    "description": "Enables 2.1 Psychic physics mode from the pause menu!",
+    "settings": {
+        "psychic-enabled": {
+            "name": "Enable 2.1 Psychic",
+            "description": "Toggles the 2.1 psychic physics.",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
